@@ -15,11 +15,11 @@
 Если понадоблюсь, можете написать мне в Telegram или на почту:
 
 <p>
-  <a href="https://t.me/MikiIang_Miklang" target="_blank">
+  <a href="https://t.me/MikiIang_Miklang" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/telegram/telegram-original.svg" width="40" height="40" alt="telegram">
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:624655michael@mail.ru">
+  <a href="mailto:624655michael@mail.ru" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/gmail-original.svg" width="40" height="40" alt="mail">
   </a>
 </p>
