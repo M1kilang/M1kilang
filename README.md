@@ -16,11 +16,11 @@
 
 <p>
   <a href="https://t.me/MikiIang_Miklang" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/telegram/telegram-original.svg" width="40" height="40" alt="telegram">
+    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="40" height="40" alt="telegram">
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:624655michael@mail.ru" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/gmail-original.svg" width="40" height="40" alt="mail">
+  <a href="mailto:624655michael@mail.ru">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="mail">
   </a>
 </p>
 
